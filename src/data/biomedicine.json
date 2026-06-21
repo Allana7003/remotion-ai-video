@@ -1,0 +1,320 @@
+{
+  "meta": {
+    "title": "生物医药前沿探索",
+    "fps": 30,
+    "durationPerScene": 6
+  },
+  "theme": {
+    "primaryColor": "#10b981",
+    "secondaryColor": "#06b6d4",
+    "accentColor": "#8b5cf6",
+    "backgroundColor": "#0a0f1a",
+    "surfaceColor": "rgba(16, 185, 129, 0.08)",
+    "textColor": "#ffffff",
+    "secondaryTextColor": "rgba(167, 243, 208, 0.7)"
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "title": "生物医药前沿探索",
+      "subtitle": "从基因编辑到精准医疗",
+      "subtitle2": "生命科学正在重塑人类健康的未来",
+      "animation": {
+        "entrance": { "type": "maskSlideIn", "duration": 1.2 },
+        "exit": { "type": "maskSlideOut", "duration": 1.0 }
+      }
+    },
+    {
+      "type": "timeline",
+      "title": "生物医药发展里程碑",
+      "duration": 7,
+      "animation": {
+        "entrance": { "type": "blurIn", "duration": 1.0 },
+        "exit": { "type": "flipOut", "duration": 0.8 }
+      },
+      "items": [
+        {
+          "date": "1953", "title": "DNA 双螺旋结构",
+          "description": "沃森和克里克揭示 DNA 双螺旋结构，开启分子生物学时代",
+          "animation": { "entrance": { "type": "default", "duration": 0.6 }, "exit": { "type": "fade", "duration": 0.3 } }
+        },
+        {
+          "date": "1990", "title": "人类基因组计划",
+          "description": "历时 13 年完成人类全基因组测序，绘制生命天书",
+          "animation": { "entrance": { "type": "zoom", "duration": 0.7 }, "exit": { "type": "fade", "duration": 0.3 } }
+        },
+        {
+          "date": "2012", "title": "CRISPR 基因编辑",
+          "description": "Jennifer Doudna 和 Emmanuelle Charpentier 发明 CRISPR-Cas9，基因编辑进入新时代",
+          "animation": { "entrance": { "type": "flipIn", "duration": 0.6 }, "exit": { "type": "fade", "duration": 0.3 } }
+        },
+        {
+          "date": "2020", "title": "mRNA 疫苗",
+          "description": "BioNTech / Moderna 在一年内研发出新冠 mRNA 疫苗，颠覆传统疫苗技术",
+          "animation": { "entrance": { "type": "blurIn", "duration": 0.7 }, "exit": { "type": "fade", "duration": 0.3 } }
+        },
+        {
+          "date": "2023", "title": "AI 辅助药物发现",
+          "description": "生成式 AI 将候选药物发现从数年缩短至数月，首款 AI 设计药物进入临床试验",
+          "animation": { "entrance": { "type": "zoom", "duration": 0.6 }, "exit": { "type": "fade", "duration": 0.3 } }
+        },
+        {
+          "date": "2025", "title": "精准医疗普及",
+          "description": "基因测序成本降至百美元级，个性化治疗方案成为临床标配",
+          "animation": { "entrance": { "type": "default", "duration": 0.7 }, "exit": { "type": "fade", "duration": 0.3 } }
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "title": "全球生物医药市场规模",
+      "value": 24500,
+      "prefix": "$",
+      "unit": "亿",
+      "subtitle": "2024 年全球市场，预计 2030 年突破 4 万亿美元",
+      "decimalPlaces": 0,
+      "animation": {
+        "entrance": { "type": "zoom", "duration": 1.5 },
+        "exit": { "type": "particleBurst", "duration": 1.0 }
+      }
+    },
+    {
+      "type": "chart",
+      "title": "全球创新药市场规模（亿美元）",
+      "chartType": "bar",
+      "unit": "亿$",
+      "animation": {
+        "entrance": { "type": "blurIn", "duration": 1.0 },
+        "exit": { "type": "blurOut", "duration": 0.8 }
+      },
+      "labels": ["2020", "2021", "2022", "2023", "2024", "2025E"],
+      "values": [8200, 9200, 10200, 11500, 13000, 14800],
+      "colors": ["#10b981", "#059669", "#047857", "#06b6d4", "#8b5cf6", "#a855f7"],
+      "durations": [0.3, 0.3, 0.4, 0.5, 0.6, 0.8]
+    },
+    {
+      "type": "bullets",
+      "title": "六大核心技术支柱",
+      "columns": 2,
+      "bulletStyle": "check",
+      "animation": {
+        "entrance": { "type": "blurIn", "duration": 1.0 },
+        "exit": { "type": "flipOut", "duration": 1.0 }
+      },
+      "itemTiming": { "startOffset": 25, "staggerDelay": 6, "holdFrames": 20 },
+      "items": [
+        { "text": "基因编辑 — CRISPR 精准改写生命密码", "animation": { "entrance": { "type": "default", "duration": 0.5 } } },
+        { "text": "细胞治疗 — CAR-T 让免疫系统精准抗癌", "animation": { "entrance": { "type": "blurIn", "duration": 0.5 } } },
+        { "text": "mRNA 技术 — 疫苗与蛋白替代疗法新平台", "animation": { "entrance": { "type": "zoom", "duration": 0.5 } } },
+        { "text": "AI 药物研发 — 从靶点发现到临床试验全链路赋能", "animation": { "entrance": { "type": "default", "duration": 0.5 } } },
+        { "text": "单细胞测序 — 解析每个细胞的独特基因表达", "animation": { "entrance": { "type": "flipIn", "duration": 0.5 } } },
+        { "text": "类器官芯片 — 体外重构器官微环境加速药物筛选", "animation": { "entrance": { "type": "zoom", "duration": 0.5 } } }
+      ]
+    },
+    {
+      "type": "pieChart",
+      "title": "生物医药研发投入分布",
+      "donut": true,
+      "showLabels": true,
+      "showTotal": true,
+      "animation": {
+        "entrance": { "type": "zoom", "duration": 1.2 },
+        "exit": { "type": "particleBurst", "duration": 1.0 }
+      },
+      "segments": [
+        { "label": "肿瘤", "value": 32, "color": "#10b981" },
+        { "label": "神经系统疾病", "value": 18, "color": "#06b6d4" },
+        { "label": "心血管疾病", "value": 15, "color": "#8b5cf6" },
+        { "label": "免疫/炎症", "value": 14, "color": "#f59e0b" },
+        { "label": "罕见病", "value": 11, "color": "#ec4899" },
+        { "label": "抗感染", "value": 10, "color": "#14b8a6" }
+      ]
+    },
+    {
+      "type": "map",
+      "title": "全球生物医药创新版图",
+      "mapLabel": "主要生物医药产业集群与研发中心分布",
+      "animation": {
+        "entrance": { "type": "blurIn", "duration": 1.2 },
+        "exit": { "type": "fade", "duration": 1.0 }
+      },
+      "locations": [
+        { "name": "波士顿", "x": 0.15, "y": 0.22, "value": 1850, "color": "#10b981", "description": "全球生物医药创新中心，哈佛/MIT 汇聚" },
+        { "name": "旧金山湾区", "x": 0.10, "y": 0.32, "value": 1420, "color": "#06b6d4", "description": "基因编辑与 AI 药研重镇" },
+        { "name": "上海", "x": 0.70, "y": 0.35, "value": 980, "color": "#8b5cf6", "description": "亚洲生物医药创新高地" },
+        { "name": "伦敦/剑桥", "x": 0.44, "y": 0.26, "value": 760, "color": "#f59e0b", "description": "欧洲生命科学核心区" },
+        { "name": "新加坡", "x": 0.80, "y": 0.58, "value": 520, "color": "#ec4899", "description": "东南亚生物医药门户" },
+        { "name": "特拉维夫", "x": 0.52, "y": 0.40, "value": 380, "color": "#14b8a6", "description": "数字医疗创新集群" }
+      ],
+      "connections": [
+        { "from": 0, "to": 1, "color": "#10b981" },
+        { "from": 0, "to": 3, "color": "#06b6d4" },
+        { "from": 2, "to": 4, "color": "#8b5cf6" },
+        { "from": 1, "to": 2, "color": "#f59e0b" },
+        { "from": 3, "to": 5, "color": "#14b8a6" }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "全球生物医药企业研发投入 TOP 5",
+      "unit": "亿美元",
+      "barColumn": 1,
+      "barColor": "#10b981",
+      "animation": {
+        "entrance": { "type": "maskSlideIn", "duration": 1.2 },
+        "exit": { "type": "blurOut", "duration": 0.8 }
+      },
+      "headers": ["企业", "研发投入", "领域", "总部"],
+      "rows": [
+        { "cells": ["罗氏", "148", "肿瘤/诊断", "瑞士"], "highlight": true },
+        { "cells": ["强生", "146", "制药/医疗器械", "美国"] },
+        { "cells": ["默克", "135", "肿瘤/疫苗", "美国"], "highlight": true },
+        { "cells": ["辉瑞", "117", "疫苗/抗感染", "美国"] },
+        { "cells": ["诺华", "100", "基因治疗/眼科", "瑞士"] }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "新药研发全流程",
+      "direction": "horizontal",
+      "animation": {
+        "entrance": { "type": "maskSlideIn", "duration": 1.2 },
+        "exit": { "type": "blurOut", "duration": 1.0 }
+      },
+      "steps": [
+        { "title": "靶点发现", "description": "基因组学 + AI 挖掘疾病靶点", "icon": "search" },
+        { "title": "先导化合物", "description": "高通量筛选 + AI 分子生成", "icon": "data" },
+        { "title": "临床前研究", "description": "细胞 / 动物实验验证安全性", "icon": "brain" },
+        { "title": "临床试验", "description": "I-III 期人体试验评估有效性与安全性", "icon": "target" },
+        { "title": "审批上市", "description": "FDA / NMPA 审评获批，惠及患者", "icon": "rocket" }
+      ]
+    },
+    {
+      "type": "cardGrid",
+      "title": "生物医药十大突破技术",
+      "columns": 3,
+      "animation": {
+        "entrance": { "type": "blurIn", "duration": 1.2 },
+        "exit": { "type": "maskSlideOut", "duration": 1.0 }
+      },
+      "cards": [
+        { "title": "CRISPR 3.0", "subtitle": "精准基因编辑", "description": "先导编辑技术，无需 DNA 双链断裂即可改写基因", "icon": "star", "color": "#10b981" },
+        { "title": "CAR-T 细胞疗法", "subtitle": "抗癌活药", "description": "改造 T 细胞精准识别并杀灭癌细胞，血液肿瘤治愈率超 80%", "icon": "robot", "color": "#06b6d4" },
+        { "title": "mRNA 平台", "subtitle": "信使 RNA", "description": "编码蛋白指令，疫苗开发周期从数年缩短至数月", "icon": "data", "color": "#8b5cf6" },
+        { "title": "AlphaFold 3", "subtitle": "蛋白质结构预测", "description": "AI 预测 2 亿+ 蛋白质结构，加速靶点发现与药物设计", "icon": "brain", "color": "#f59e0b" },
+        { "title": "类器官芯片", "subtitle": "Organs-on-Chips", "description": "微流控芯片上培养微型器官，替代部分动物实验", "icon": "gear", "color": "#ec4899" },
+        { "title": "ADC 药物", "subtitle": "抗体偶联药物", "description": "智能导弹式药物，精准递送毒素至肿瘤细胞", "icon": "target", "color": "#14b8a6" },
+        { "title": "基因治疗", "subtitle": "一次性治愈", "description": "AAV 载体递送正常基因，治疗遗传性疾病", "icon": "light", "color": "#a855f7" },
+        { "title": "单细胞多组学", "subtitle": "细胞级解析", "description": "同时分析数万个细胞的基因、蛋白、代谢信息", "icon": "code", "color": "#3b82f6" },
+        { "title": "AI 分子生成", "subtitle": "生成式药物设计", "description": "生成式 AI 每秒创造百万级全新候选分子结构", "icon": "chat", "color": "#f97316" }
+      ]
+    },
+    {
+      "type": "tree",
+      "title": "生物医药知识体系",
+      "animation": {
+        "entrance": { "type": "maskSlideIn", "duration": 1.2 },
+        "exit": { "type": "fade", "duration": 1.0 }
+      },
+      "root": {
+        "name": "生物医药",
+        "color": "#10b981",
+        "children": [
+          {
+            "name": "基础科学",
+            "color": "#06b6d4",
+            "children": [
+              { "name": "基因组学", "value": 35 },
+              { "name": "蛋白组学", "value": 25 },
+              { "name": "细胞生物学", "value": 30 }
+            ]
+          },
+          {
+            "name": "治疗技术",
+            "color": "#8b5cf6",
+            "children": [
+              { "name": "小分子药物", "value": 28 },
+              { "name": "抗体药物", "value": 30 },
+              { "name": "细胞基因治疗", "value": 42 }
+            ]
+          },
+          {
+            "name": "交叉前沿",
+            "color": "#f59e0b",
+            "children": [
+              { "name": "AI 药物研发", "value": 45 },
+              { "name": "生物信息学", "value": 25 },
+              { "name": "纳米医学", "value": 20 }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "network",
+      "title": "生物医药技术与应用关系图谱",
+      "animation": {
+        "entrance": { "type": "blurIn", "duration": 1.2 },
+        "exit": { "type": "particleBurst", "duration": 1.2 }
+      },
+      "nodes": [
+        { "name": "基因编辑", "x": 0.25, "y": 0.20, "size": 28, "color": "#10b981", "icon": "star" },
+        { "name": "细胞治疗", "x": 0.50, "y": 0.18, "size": 30, "color": "#06b6d4", "icon": "robot" },
+        { "name": "抗体药物", "x": 0.72, "y": 0.28, "size": 26, "color": "#8b5cf6", "icon": "target" },
+        { "name": "AI 药研", "x": 0.68, "y": 0.52, "size": 28, "color": "#f59e0b", "icon": "brain" },
+        { "name": "基因治疗", "x": 0.45, "y": 0.45, "size": 24, "color": "#ec4899", "icon": "light" },
+        { "name": "mRNA 技术", "x": 0.30, "y": 0.52, "size": 22, "color": "#14b8a6", "icon": "data" },
+        { "name": "精准医疗", "x": 0.20, "y": 0.42, "size": 24, "color": "#a855f7", "icon": "gear" },
+        { "name": "肿瘤免疫", "x": 0.55, "y": 0.68, "size": 26, "color": "#3b82f6", "icon": "globe" }
+      ],
+      "edges": [
+        { "from": 0, "to": 1, "label": "细胞改造", "color": "#10b981", "width": 3 },
+        { "from": 0, "to": 4, "label": "遗传修复", "color": "#ec4899", "width": 2 },
+        { "from": 1, "to": 7, "label": "肿瘤治疗", "color": "#3b82f6", "width": 2.5 },
+        { "from": 2, "to": 7, "label": "免疫应答", "color": "#06b6d4", "width": 2 },
+        { "from": 3, "to": 5, "label": "序列优化", "color": "#14b8a6", "width": 2 },
+        { "from": 3, "to": 6, "label": "数据驱动", "color": "#a855f7", "width": 1.5 },
+        { "from": 4, "to": 6, "label": "个体化方案", "color": "#8b5cf6", "width": 2 },
+        { "from": 5, "to": 4, "label": "递送系统", "color": "#f59e0b", "width": 1.5 },
+        { "from": 6, "to": 7, "label": "临床落地", "color": "#f59e0b", "width": 2 }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "生物医药的未来展望",
+      "columns": 1,
+      "bulletStyle": "number",
+      "animation": {
+        "entrance": { "type": "flipIn", "duration": 1.0 },
+        "exit": { "type": "maskSlideOut", "duration": 1.0 }
+      },
+      "items": [
+        { "text": "AI 驱动的端到端药物研发：从靶点发现到临床试验全流程智能化", "animation": { "entrance": { "type": "default", "duration": 0.5 } }, "duration": 1.5 },
+        { "text": "通用型细胞治疗：异体 CAR-T 降低成本，让更多患者受益", "animation": { "entrance": { "type": "blurIn", "duration": 0.5 } } },
+        { "text": "可编程 mRNA 药物：按需编码治疗性蛋白，开启蛋白替代新纪元", "animation": { "entrance": { "type": "zoom", "duration": 0.5 } } },
+        { "text": "体内基因编辑：肝脏/造血干细胞原位修复，一次性治愈遗传病", "animation": { "entrance": { "type": "default", "duration": 0.5 } } },
+        { "text": "数字生物标志物：可穿戴设备 + AI 实现疾病早筛与实时监测", "animation": { "entrance": { "type": "flipIn", "duration": 0.5 } } }
+      ]
+    },
+    {
+      "type": "quote",
+      "quote": "生物医药正在经历一场由 AI 和基因技术驱动的革命，未来十年，我们将看到以前只在科幻小说中出现的治疗方法成为现实。",
+      "author": "Jennifer Doudna",
+      "title": "CRISPR 基因编辑先驱 · 诺贝尔化学奖得主",
+      "animation": {
+        "entrance": { "type": "zoom", "duration": 1.5 },
+        "exit": { "type": "particleBurst", "duration": 1.2 }
+      }
+    },
+    {
+      "type": "title",
+      "title": "感谢观看",
+      "subtitle": "生命科学的黄金时代才刚刚开始",
+      "subtitle2": "Make by Remotion",
+      "animation": {
+        "entrance": { "type": "flipIn", "duration": 1.2 },
+        "exit": { "type": "maskSlideOut", "duration": 1.2 }
+      }
+    }
+  ]
+}

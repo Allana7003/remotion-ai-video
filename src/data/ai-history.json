@@ -1,0 +1,334 @@
+{
+  "meta": {
+    "title": "人工智能发展简史",
+    "fps": 30,
+    "durationPerScene": 6
+  },
+  "theme": {
+    "primaryColor": "#8b5cf6",
+    "secondaryColor": "#06b6d4",
+    "accentColor": "#10b981",
+    "backgroundColor": "#0f0f1a",
+    "surfaceColor": "rgba(30, 30, 50, 0.85)",
+    "textColor": "#ffffff",
+    "secondaryTextColor": "rgba(199, 210, 254, 0.7)"
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "title": "人工智能发展简史",
+      "subtitle": "从图灵测试到 GPT 时代",
+      "subtitle2": "一段改变世界的技术演进之路",
+      "animation": {
+        "entrance": { "type": "zoom", "duration": 1.2 },
+        "exit": { "type": "fade", "duration": 1.0 }
+      }
+    },
+    {
+      "type": "timeline",
+      "title": "AI 发展里程碑",
+      "duration": 6,
+      "animation": {
+        "entrance": { "type": "fade", "duration": 0.8 },
+        "exit": { "type": "fade", "duration": 0.2 }
+      },
+      "items": [
+        {
+          "date": "1950", "title": "图灵测试",
+          "description": "艾伦·图灵发表《计算机器与智能》，提出机器智能的检验标准",
+          "animation": { "entrance": { "type": "default", "duration": 0.5 }, "exit": { "type": "fade", "duration": 0.3 } }
+        },
+        {
+          "date": "1956", "title": "达特茅斯会议",
+          "description": "John McCarthy 首次提出「人工智能」一词，AI 正式诞生",
+          "animation": { "entrance": { "type": "default", "duration": 0.5 }, "exit": { "type": "fade", "duration": 0.3 } }
+        },
+        {
+          "date": "1997", "title": "深蓝战胜卡斯帕罗夫",
+          "description": "IBM 的深蓝计算机首次击败国际象棋世界冠军",
+          "animation": { "entrance": { "type": "zoom", "duration": 0.6 }, "exit": { "type": "fade", "duration": 0.3 } }
+        },
+        {
+          "date": "2012", "title": "深度学习革命",
+          "description": "AlexNet 在 ImageNet 大赛中大幅领先，掀起深度学习浪潮",
+          "animation": { "entrance": { "type": "zoom", "duration": 0.6 }, "exit": { "type": "fade", "duration": 0.3 } }
+        },
+        {
+          "date": "2017", "title": "Transformer 架构",
+          "description": "Google 提出 Transformer，奠定现代大语言模型基础",
+          "animation": { "entrance": { "type": "default", "duration": 0.5 }, "exit": { "type": "fade", "duration": 0.3 } }
+        },
+        {
+          "date": "2022", "title": "ChatGPT 发布",
+          "description": "OpenAI 发布对话式 AI，两个月用户破亿，引爆全球 AI 热潮",
+          "animation": { "entrance": { "type": "zoom", "duration": 0.6 }, "exit": { "type": "fade", "duration": 0.3 } }
+        }
+      ]
+    },
+    {
+      "type": "chart",
+      "title": "全球 AI 市场规模（亿美元）",
+      "chartType": "bar",
+      "unit": "亿$",
+      "animation": {
+        "entrance": { "type": "fade", "duration": 1.0 },
+        "exit": { "type": "fade", "duration": 1.0 }
+      },
+      "labels": ["2020", "2021", "2022", "2023", "2024"],
+      "values": [500, 700, 950, 1360, 1840],
+      "colors": ["#8b5cf6", "#7c3aed", "#6d28d9", "#06b6d4", "#10b981"],
+      "durations": [0.3, 0.3, 0.5, 0.5, 1.0]
+    },
+    {
+      "type": "pieChart",
+      "title": "AI 投融资分布",
+      "donut": true,
+      "showLabels": true,
+      "showTotal": true,
+      "animation": {
+        "entrance": { "type": "fade", "duration": 1.0 },
+        "exit": { "type": "fade", "duration": 1.0 }
+      },
+      "segments": [
+        { "label": "生成式 AI", "value": 42, "color": "#8b5cf6" },
+        { "label": "医疗 AI", "value": 18, "color": "#10b981" },
+        { "label": "自动驾驶", "value": 15, "color": "#f59e0b" },
+        { "label": "NLP/CV", "value": 15, "color": "#06b6d4" },
+        { "label": "其他", "value": 10, "color": "#ec4899" }
+      ]
+    },
+    {
+      "type": "tree",
+      "title": "AI 知识体系",
+      "animation": {
+        "entrance": { "type": "fade", "duration": 0.8 },
+        "exit": { "type": "fade", "duration": 1.0 }
+      },
+      "root": {
+        "name": "人工智能",
+        "color": "#8b5cf6",
+        "children": [
+          {
+            "name": "机器学习",
+            "color": "#06b6d4",
+            "children": [
+              { "name": "监督学习", "value": 45 },
+              { "name": "无监督学习", "value": 25 },
+              { "name": "强化学习", "value": 30 }
+            ]
+          },
+          {
+            "name": "深度学习",
+            "color": "#10b981",
+            "children": [
+              { "name": "CNN", "value": 35 },
+              { "name": "RNN", "value": 15 },
+              { "name": "Transformer", "value": 50 }
+            ]
+          },
+          {
+            "name": "应用领域",
+            "color": "#f59e0b",
+            "children": [
+              { "name": "NLP", "value": 40 },
+              { "name": "计算机视觉", "value": 35 },
+              { "name": "语音识别", "value": 25 }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "全球 AI 企业融资 TOP 5",
+      "unit": "亿美元",
+      "barColumn": 1,
+      "barColor": "#8b5cf6",
+      "animation": {
+        "entrance": { "type": "fade", "duration": 0.8 },
+        "exit": { "type": "fade", "duration": 1.0 }
+      },
+      "headers": ["企业", "融资额", "领域", "总部"],
+      "rows": [
+        { "cells": ["OpenAI", "139", "大语言模型", "美国"] },
+        { "cells": ["Anthropic", "76", "AI 安全", "美国"], "highlight": true },
+        { "cells": ["DeepMind", "50", "AGI 研究", "英国"] },
+        { "cells": ["Databricks", "43", "数据平台", "美国"], "highlight": true },
+        { "cells": ["智谱 AI", "35", "大语言模型", "中国"] }
+      ]
+    },
+    {
+      "type": "map",
+      "title": "AI 创新全球布局",
+      "mapLabel": "主要 AI 研发中心与投资热力分布",
+      "animation": {
+        "entrance": { "type": "fade", "duration": 1.0 },
+        "exit": { "type": "fade", "duration": 1.0 }
+      },
+      "locations": [
+        { "name": "硅谷", "x": 0.22, "y": 0.32, "value": 980, "color": "#8b5cf6", "description": "全球 AI 创新中心" },
+        { "name": "北京", "x": 0.68, "y": 0.35, "value": 720, "color": "#06b6d4", "description": "亚洲 AI 重镇" },
+        { "name": "伦敦", "x": 0.45, "y": 0.28, "value": 450, "color": "#10b981", "description": "欧洲 AI 枢纽" },
+        { "name": "多伦多", "x": 0.18, "y": 0.25, "value": 380, "color": "#f59e0b", "description": "深度学习发源地" },
+        { "name": "特拉维夫", "x": 0.52, "y": 0.38, "value": 290, "color": "#ec4899", "description": "网络安全+AI" },
+        { "name": "新加坡", "x": 0.78, "y": 0.55, "value": 210, "color": "#3b82f6", "description": "东南亚 AI 门户" }
+      ],
+      "connections": [
+        { "from": 0, "to": 1, "color": "#8b5cf6" },
+        { "from": 0, "to": 2, "color": "#10b981" },
+        { "from": 0, "to": 3, "color": "#f59e0b" },
+        { "from": 1, "to": 5, "color": "#3b82f6" },
+        { "from": 2, "to": 4, "color": "#ec4899" }
+      ]
+    },
+    {
+      "type": "network",
+      "title": "AI 关键技术与应用关系图谱",
+      "animation": {
+        "entrance": { "type": "fade", "duration": 1.0 },
+        "exit": { "type": "fade", "duration": 1.0 }
+      },
+      "nodes": [
+        { "name": "Transformer", "x": 0.30, "y": 0.25, "size": 30, "color": "#8b5cf6", "icon": "brain" },
+        { "name": "GPT / LLM", "x": 0.55, "y": 0.20, "size": 32, "color": "#06b6d4", "icon": "chat" },
+        { "name": "多模态", "x": 0.75, "y": 0.30, "size": 26, "color": "#10b981", "icon": "star" },
+        { "name": "AI Agent", "x": 0.70, "y": 0.55, "size": 28, "color": "#f59e0b", "icon": "robot" },
+        { "name": "RAG", "x": 0.50, "y": 0.45, "size": 24, "color": "#ec4899", "icon": "book" },
+        { "name": "向量数据库", "x": 0.35, "y": 0.55, "size": 22, "color": "#3b82f6", "icon": "data" },
+        { "name": "推理优化", "x": 0.20, "y": 0.45, "size": 22, "color": "#a855f7", "icon": "gear" },
+        { "name": "AI 应用", "x": 0.55, "y": 0.70, "size": 26, "color": "#14b8a6", "icon": "globe" }
+      ],
+      "edges": [
+        { "from": 0, "to": 1, "label": "基础架构", "color": "#8b5cf6", "width": 3 },
+        { "from": 1, "to": 2, "label": "能力扩展", "color": "#06b6d4", "width": 2.5 },
+        { "from": 1, "to": 4, "label": "知识增强", "color": "#ec4899", "width": 2 },
+        { "from": 4, "to": 5, "label": "存储检索", "color": "#3b82f6", "width": 2 },
+        { "from": 1, "to": 3, "label": "自主决策", "color": "#f59e0b", "width": 2.5 },
+        { "from": 0, "to": 6, "label": "效率提升", "color": "#a855f7", "width": 1.5 },
+        { "from": 3, "to": 7, "label": "落地场景", "color": "#14b8a6", "width": 2 },
+        { "from": 2, "to": 7, "label": "内容生成", "color": "#10b981", "width": 2 },
+        { "from": 5, "to": 4, "label": "语义搜索", "color": "#3b82f6", "width": 1.5 }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "AI 核心技术方向",
+      "columns": 2,
+      "bulletStyle": "check",
+      "animation": {
+        "entrance": { "type": "fade", "duration": 0.8 },
+        "exit": { "type": "fade", "duration": 1.0 }
+      },
+      "itemTiming": { "startOffset": 25, "staggerDelay": 6, "holdFrames": 20 },
+      "items": [
+        { "text": "自然语言处理 (NLP)", "animation": { "entrance": { "type": "default", "duration": 0.5 } } },
+        { "text": "计算机视觉 (CV)", "animation": { "entrance": { "type": "blurIn", "duration": 0.5 } } },
+        { "text": "强化学习 (RL)", "animation": { "entrance": { "type": "zoom", "duration": 0.5 } } },
+        { "text": "生成式 AI (GenAI)", "animation": { "entrance": { "type": "default", "duration": 0.5 }, "exit": { "type": "fade", "duration": 0.3 } } },
+        { "text": "多模态学习", "animation": { "entrance": { "type": "flipIn", "duration": 0.5 } } },
+        { "text": "AI Agent 智能体", "animation": { "entrance": { "type": "zoom", "duration": 0.5 } } },
+        { "text": "具身智能", "animation": { "entrance": { "type": "default", "duration": 0.5 } } },
+        { "text": "AI 安全与对齐", "animation": { "entrance": { "type": "zoom", "duration": 0.5 } } }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "AI 项目开发流程",
+      "direction": "horizontal",
+      "animation": {
+        "entrance": { "type": "fade", "duration": 1.0 },
+        "exit": { "type": "fade", "duration": 1.0 }
+      },
+      "steps": [
+        { "title": "数据采集", "description": "收集高质量训练数据", "icon": "data" },
+        { "title": "模型设计", "description": "选择网络架构与算法", "icon": "brain" },
+        { "title": "训练调优", "description": "GPU 集群分布式训练", "icon": "gear" },
+        { "title": "评估部署", "description": "测试准确率 + 上线服务", "icon": "rocket" }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "AI 带来的变革",
+      "columns": 1,
+      "bulletStyle": "number",
+      "animation": {
+        "entrance": { "type": "fade", "duration": 0.8 },
+        "exit": { "type": "fade", "duration": 1.2 }
+      },
+      "items": [
+        { "text": "生产效率提升：自动化重复性工作，释放创造力", "animation": { "entrance": { "type": "default", "duration": 0.5 } }, "duration": 1.5 },
+        { "text": "医疗突破：AI 辅助诊断、药物研发提速数十倍", "animation": { "entrance": { "type": "blurIn", "duration": 0.5 } } },
+        { "text": "教育革命：个性化学习、智能辅导", "animation": { "entrance": { "type": "zoom", "duration": 0.5 } } },
+        { "text": "科学发现：AlphaFold 破解蛋白质折叠难题", "animation": { "entrance": { "type": "default", "duration": 0.5 } } },
+        { "text": "内容创作：文字、图像、视频、音乐全领域覆盖", "animation": { "entrance": { "type": "flipIn", "duration": 0.5 } } }
+      ]
+    },
+    {
+      "type": "cardGrid",
+      "title": "AI 关键人物",
+      "columns": 3,
+      "animation": {
+        "entrance": { "type": "fade", "duration": 1.0 },
+        "exit": { "type": "fade", "duration": 1.0 }
+      },
+      "cards": [
+        { "title": "Alan Turing", "subtitle": "计算机科学之父", "description": "图灵测试提出者，奠定 AI 理论基础", "icon": "brain", "color": "#8b5cf6" },
+        { "title": "Geoffrey Hinton", "subtitle": "深度学习之父", "description": "反向传播算法先驱，神经网络的复兴者", "icon": "person", "color": "#06b6d4" },
+        { "title": "Sam Altman", "subtitle": "OpenAI CEO", "description": "领导 GPT 系列研发，推动 AGI 愿景", "icon": "star", "color": "#10b981" },
+        { "title": "Demis Hassabis", "subtitle": "DeepMind CEO", "description": "AlphaGo / AlphaFold 核心领导者", "icon": "brain", "color": "#f59e0b" },
+        { "title": "李飞飞", "subtitle": "斯坦福教授", "description": "ImageNet 创立者，推动计算机视觉革命", "icon": "target", "color": "#ec4899" },
+        { "title": "Andrej Karpathy", "subtitle": "前 Tesla AI 总监", "description": "AI 教育先驱，贡献大量深度学习开源教程", "icon": "robot", "color": "#3b82f6" }
+      ]
+    },
+    {
+      "type": "code",
+      "title": "核心算法示意",
+      "duration": 6,
+      "language": "Python",
+      "showLineNumbers": true,
+      "animation": {
+        "entrance": { "type": "fade", "duration": 0.5 },
+        "exit": { "type": "fade", "duration": 0.5 }
+      },
+      "code": [
+        "import torch",
+        "import torch.nn as nn",
+        "",
+        "class TransformerBlock(nn.Module):",
+        "    def __init__(self, d_model, n_heads):",
+        "        super().__init__()",
+        "        self.attention = nn.MultiheadAttention(d_model, n_heads)",
+        "        self.ffn = nn.Sequential(",
+        "            nn.Linear(d_model, d_model * 4),",
+        "            nn.ReLU(),",
+        "            nn.Linear(d_model * 4, d_model),",
+        "        )",
+        "    ",
+        "    def forward(self, x):",
+        "        x = x + self.attention(x, x, x)[0]",
+        "        x = x + self.ffn(x)",
+        "        return x"
+      ]
+    },
+    {
+      "type": "quote",
+      "quote": "人工智能将成为人类历史上最伟大的技术革命，它将以我们始料未及的方式改变世界。",
+      "author": "Sam Altman",
+      "title": "OpenAI CEO",
+      "animation": {
+        "entrance": { "type": "fade", "duration": 1.0 },
+        "exit": { "type": "fade", "duration": 1.5 }
+      }
+    },
+    {
+      "type": "title",
+      "title": "感谢观看",
+      "subtitle": "未来已来，只是分布不均",
+      "subtitle2": "Make by Remotion",
+      "animation": {
+        "entrance": { "type": "fade", "duration": 1.0 },
+        "exit": { "type": "fade", "duration": 1.0 }
+      }
+    }
+  ]
+}

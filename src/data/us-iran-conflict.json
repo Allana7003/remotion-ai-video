@@ -1,0 +1,218 @@
+{
+  "meta": {
+    "title": "美伊冲突：中东的五十年博弈",
+    "fps": 30,
+    "durationPerScene": 6
+  },
+  "theme": {
+    "primaryColor": "#dc2626",
+    "secondaryColor": "#f59e0b",
+    "accentColor": "#ef4444",
+    "backgroundColor": "#0a0a0f",
+    "surfaceColor": "rgba(30, 15, 20, 0.85)",
+    "textColor": "#fef2f2",
+    "secondaryTextColor": "rgba(252, 211, 177, 0.65)"
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "title": "美伊冲突",
+      "subtitle": "中东的五十年博弈",
+      "subtitle2": "从盟友到宿敌的对抗之路",
+      "animation": {
+        "entrance": { "type": "blurIn", "duration": 1.5 },
+        "exit": { "type": "fade", "duration": 1.2 }
+      }
+    },
+    {
+      "type": "timeline",
+      "title": "美伊关系关键时间线",
+      "duration": 14,
+      "animation": {
+        "entrance": { "type": "fade", "duration": 0.8 },
+        "exit": { "type": "fade", "duration": 0.3 }
+      },
+      "itemTiming": {
+        "startOffset": 25,
+        "staggerDelay": 12,
+        "holdFrames": 30
+      },
+      "items": [
+        {
+          "date": "1953",
+          "title": "伊朗政变",
+          "description": "CIA 策划阿贾克斯行动，推翻民选首相摩萨台，巴列维国王独揽大权",
+          "animation": { "entrance": { "type": "default", "duration": 0.5 }, "exit": { "type": "fade", "duration": 0.3 } },
+          "duration": 1.5
+        },
+        {
+          "date": "1979",
+          "title": "伊斯兰革命与人质危机",
+          "description": "霍梅尼领导革命推翻巴列维；52 名美国人质被扣 444 天，美伊断交",
+          "animation": { "entrance": { "type": "default", "duration": 0.5 }, "exit": { "type": "fade", "duration": 0.3 } },
+          "duration": 2.0
+        },
+        {
+          "date": "2015",
+          "title": "伊核协议 (JCPOA)",
+          "description": "美、英、法、德、中、俄与伊朗达成协议——伊朗限核、国际解除制裁",
+          "animation": { "entrance": { "type": "zoom", "duration": 0.6 }, "exit": { "type": "fade", "duration": 0.3 } },
+          "duration": 1.5
+        },
+        {
+          "date": "2018",
+          "title": "美国退出伊核协议",
+          "description": "特朗普单方面退出 JCPOA，重启严厉经济制裁，伊朗随后逐步突破浓缩铀限制",
+          "animation": { "entrance": { "type": "default", "duration": 0.5 }, "exit": { "type": "fade", "duration": 0.3 } },
+          "duration": 2.0
+        },
+        {
+          "date": "2020.1",
+          "title": "苏莱曼尼遇刺",
+          "description": "美军无人机在巴格达击杀伊朗圣城旅指挥官苏莱曼尼，伊朗回击导弹袭击美军基地",
+          "animation": { "entrance": { "type": "zoom", "duration": 0.5 }, "exit": { "type": "fade", "duration": 0.3 } },
+          "duration": 2.0
+        },
+        {
+          "date": "2024",
+          "title": "中东新格局",
+          "description": "以色列-哈马斯战争外溢，美伊代理人战争持续升级，中东陷入更大规模动荡",
+          "animation": { "entrance": { "type": "default", "duration": 0.5 }, "exit": { "type": "fade", "duration": 0.3 } }
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "title": "美国对伊朗制裁累计",
+      "value": 1500,
+      "unit": "余项制裁",
+      "subtitle": "自 1979 年以来美国财政部与国务院对伊朗实施的各类型制裁",
+      "animation": {
+        "entrance": { "type": "blurIn", "duration": 1.2 },
+        "exit": { "type": "blurOut", "duration": 1.0 }
+      }
+    },
+    {
+      "type": "imageText",
+      "title": "苏莱曼尼之死",
+      "description": "2020 年 1 月 3 日，美军无人机在巴格达国际机场附近发动空袭，击杀伊朗伊斯兰革命卫队圣城旅指挥官卡西姆·苏莱曼尼。此举将美伊对抗推向历史最高点，伊朗随后向美军基地发射导弹报复，双方险些陷入全面战争。",
+      "imageUrl": "/images/soleimani.jpg",
+      "imagePosition": "right",
+      "animation": {
+        "entrance": { "type": "blurIn", "duration": 1.5 },
+        "exit": { "type": "blurOut", "duration": 1.0 }
+      }
+    },
+    {
+      "type": "chart",
+      "title": "美伊军事实力对比（2024）",
+      "chartType": "bar",
+      "unit": "",
+      "animation": {
+        "entrance": { "type": "fade", "duration": 1.0 },
+        "exit": { "type": "fade", "duration": 1.0 }
+      },
+      "labels": ["军费(十亿$)", "现役军人(万)", "坦克", "战机", "航母"],
+      "values": [886, 133, 4700, 3200, 11],
+      "colors": ["#dc2626", "#ea580c", "#f59e0b", "#eab308", "#ef4444"],
+      "durations": [0.5, 0.5, 0.5, 0.5, 1.2]
+    },
+    {
+      "type": "compare",
+      "title": "双方核心立场对比",
+      "animation": {
+        "entrance": { "type": "flipIn", "duration": 1.2 },
+        "exit": { "type": "flipOut", "duration": 1.0 }
+      },
+      "leftSide": {
+        "label": "美国立场",
+        "color": "#dc2626",
+        "items": [
+          "阻止伊朗获得核武器",
+          "保护以色列和海湾盟友安全",
+          "维护中东石油美元体系",
+          "遏制伊朗地区影响力扩张",
+          "通过极限施压迫使伊朗让步"
+        ]
+      },
+      "rightSide": {
+        "label": "伊朗立场",
+        "color": "#f59e0b",
+        "items": [
+          "和平利用核能的合法权利",
+          "反对外部势力干涉中东事务",
+          "驱逐美国在中东的军事存在",
+          "支持地区代理人的合法权利",
+          "以发展弹道导弹作为威慑手段"
+        ]
+      }
+    },
+    {
+      "type": "bullets",
+      "title": "冲突核心根源",
+      "columns": 2,
+      "bulletStyle": "check",
+      "animation": {
+        "entrance": { "type": "fade", "duration": 0.8 },
+        "exit": { "type": "fade", "duration": 1.0 }
+      },
+      "itemTiming": {
+        "startOffset": 25,
+        "staggerDelay": 8,
+        "holdFrames": 25
+      },
+      "items": [
+        { "text": "1953 年 CIA 政变埋下怨恨种子", "animation": { "entrance": { "type": "default", "duration": 0.5 } } },
+        { "text": "伊朗核计划引发制裁与对峙", "animation": { "entrance": { "type": "blurIn", "duration": 0.5 } } },
+        { "text": "美国在中东的军事存在被视为威胁", "animation": { "entrance": { "type": "zoom", "duration": 0.5 } } },
+        { "text": "伊朗输出革命与代理人战争", "animation": { "entrance": { "type": "default", "duration": 0.5 } } },
+        { "text": "以色列因素：立场碰撞", "animation": { "entrance": { "type": "flipIn", "duration": 0.5 } } },
+        { "text": "能源地缘：霍尔木兹海峡", "animation": { "entrance": { "type": "zoom", "duration": 0.5 } } },
+        { "text": "神权政体 vs 民主自由", "animation": { "entrance": { "type": "default", "duration": 0.5 } } },
+        { "text": "制裁→反制→升级的死循环", "animation": { "entrance": { "type": "zoom", "duration": 0.5 } } }
+      ]
+    },
+    {
+      "type": "quote",
+      "quote": "伊朗问题不是核武器问题，而是伊朗在中东的地位问题。只要伊朗寻求地区霸权，冲突就不会停止。",
+      "author": "Henry Kissinger",
+      "title": "前美国国务卿",
+      "animation": {
+        "entrance": { "type": "flipIn", "duration": 1.5 },
+        "exit": { "type": "blurOut", "duration": 1.2 }
+      }
+    },
+    {
+      "type": "bullets",
+      "title": "冲突带来的深远影响",
+      "columns": 1,
+      "bulletStyle": "number",
+      "animation": {
+        "entrance": { "type": "fade", "duration": 0.8 },
+        "exit": { "type": "fade", "duration": 1.2 }
+      },
+      "itemTiming": {
+        "startOffset": 20,
+        "staggerDelay": 12,
+        "holdFrames": 25
+      },
+      "items": [
+        { "text": "中东长期动荡：多场代理人战争蔓延叙利亚、也门、黎巴嫩", "animation": { "entrance": { "type": "default", "duration": 0.5 } }, "duration": 2.0 },
+        { "text": "全球经济风险：霍尔木兹海峡若被封锁，国际油价将剧烈震荡", "animation": { "entrance": { "type": "blurIn", "duration": 0.5 } } },
+        { "text": "核扩散风险：伊朗铀浓缩水平逼近武器级，中东多国考虑拥核", "animation": { "entrance": { "type": "zoom", "duration": 0.5 } } },
+        { "text": "人道主义危机：严厉制裁导致伊朗药品短缺、民生困难", "animation": { "entrance": { "type": "default", "duration": 0.5 } } },
+        { "text": "大国博弈舞台：中俄美欧在伊朗问题上的角力重塑国际秩序", "animation": { "entrance": { "type": "flipIn", "duration": 0.5 } } }
+      ]
+    },
+    {
+      "type": "title",
+      "title": "以史为鉴",
+      "subtitle": "对抗从未带来真正的安全，对话才是唯一的出路",
+      "subtitle2": "Make by Remotion",
+      "animation": {
+        "entrance": { "type": "blurIn", "duration": 1.5 },
+        "exit": { "type": "fade", "duration": 1.0 }
+      }
+    }
+  ]
+}
